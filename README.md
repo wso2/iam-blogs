@@ -119,6 +119,7 @@
 * [Sahan Dilshan](https://sahandilshan.medium.com)
 * [Sahan Gunathilaka](https://medium.com/@sahangunathilaka)
 * [Sajith Ekanayaka](https://medium.com/@sajithekanayaka)
+* [Sajitha Jayawickrama](https://medium.com/@sajitha-tj)
 * [Sanduni Nagahage](https://medium.com/@sandunin )
 * [Sandushi Dileka](https://medium.com/@sandushidileka2)
 * [Sarubi Thillainathan](https://medium.com/@stsarut)
